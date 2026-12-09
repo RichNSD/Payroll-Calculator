@@ -3,3 +3,5 @@ localStorage.json
 
 # Node
 node_modules/
+.vscode/
+assets/vectorcraft/
